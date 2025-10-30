@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="120dp"
+    android:background="@drawable/buton_style_two"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="12dp"
+    android:clickable="true"
+    android:focusable="true">
+    <!-- Imagen del perro -->
+    <ImageView
+        android:id="@+id/imgPuppy"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ic_dogs"
+        android:scaleType="centerCrop"
+        android:layout_marginEnd="16dp" />
+
+    <!-- Información del gato -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView android:id="@+id/tvPuppyName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Billi"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/btn_one"
+            android:layout_marginBottom="4dp" />
+
+        <TextView android:id="@+id/tvPuppyAge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3 meses"
+            android:textSize="16sp"
+            android:textColor="@color/gray" />
+
+        <TextView
+            android:id="@+id/tvPuppyDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Billi... es rabioso xD"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:maxLines="2"
+            android:ellipsize="end" />
+    </LinearLayout>
+</LinearLayout>

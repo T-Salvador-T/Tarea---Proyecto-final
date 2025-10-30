@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">App-pet</string>
+    <string name="name">Nombre completo</string>
+    <string name="email">Corre eletrónico</string>
+    <string name="passwd">Contraseña</string>
+    <string name="confrim_passwd">Confirmar contraseña</string>
+    <string name="sign_up">Iniciar Sesión</string>
+    <string name="no_account">¿No tienes cuenta? Regístrate aquí</string>
+    <string name="welcome">¡Bienvenid@!</string>
+    <string name="welcome_two">Inicia sesión si tienes una cuenta</string>
+    <string name="register">Registrarse</string>
+    <string name="register_user">Registro de Usuario</string>
+    <string name="rol_selection">Selecciona tu rol:</string>
+    <string name="normal_user">Usuario Normal</string>
+    <string name="employe">Empleado</string>
+    <string name="have_account">¿Ya tienes una cuenta? Iniciar sesión</string>
+    <string name="hello">Hola, usuario</string>
+    <string name="search">Buscar...</string>
+    <string name="requests">Mis solicitudes</string>
+    <string name="adopt_a_puppy">Adopta un Perrito</string>
+    <string name="adopt_a_kitty">Adopta un Gatito</string>
+    <string name="adopt_a_kitty_two">Felinos en adopción</string>
+    <string name="adopt_a_puppy_two">Caninos en adopción</string>
+    <string name="my_request">Mis solicitudes</string>
+    <string name="request">Solicitud de adopción</string>
+    <string name="adopt_me">Adóptame 🐾</string>
+    <string name="complet_data">Completa tus datos para enviar la solicitud de adopción 🐾</string>
+    <string name="phone">Teléfono de contacto</string>
+    <string name="address">Dirección completa</string>
+    <string name="reason">¿Por qué deseas adoptar?</string>
+    <string name="send_request">Enviar Solicitud</string>
+    <string name="accepted">Solicitud Aceptada</string>
+    <string name="deny">Solicitud Denegada</string>
+    <string name="date">Fecha:</string>
+    <string name="adopt_reason">Motivo de la adopción:</string>
+    <string name="user_request">Solicitado por:</string>
+</resources>

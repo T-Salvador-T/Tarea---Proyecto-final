@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".AdoptActivity"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Sección superior -->
+    <LinearLayout
+        android:id="@+id/headerSection"
+        android:layout_width="match_parent"
+        android:layout_height="230dp"
+        android:background="@color/btn_one"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Flecha de regreso -->
+        <ImageView
+            android:id="@+id/arrowBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:srcCompat="@drawable/ic_arrow_back_two" />
+    </LinearLayout>
+
+    <!-- Imagen circular flotante -->
+    <ImageView
+        android:id="@+id/imgPet"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_below="@id/headerSection"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="-75dp"
+        android:background="@drawable/circle_white_bg"
+        android:padding="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_cats" />
+
+    <!-- Contenido inferior -->
+    <LinearLayout
+        android:id="@+id/contentSection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imgPet"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/tvPetName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:gravity="center"
+            android:text="Billi"
+            android:textColor="@color/btn_one"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvPetAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="Edad: 3 meses"
+            android:textColor="@color/gray"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/tvPetDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="40dp"
+            android:gravity="center"
+            android:text="Billi es billi :D"
+            android:textColor="@color/black"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnAdopt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/buton_style_one"
+            android:text="@string/adopt_me"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            app:backgroundTint="@null" />
+    </LinearLayout>
+
+</RelativeLayout>

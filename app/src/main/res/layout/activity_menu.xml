@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".MenuActivity"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- "header" -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:orientation="vertical"
+        android:background="@color/btn_one"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="40dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvHola"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/hello"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/white"/>
+            </LinearLayout>
+
+            <!-- Imagen de perfil -->
+            <ImageView
+                android:id="@+id/imgPerfil"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/ic_person"
+                android:scaleType="centerCrop"
+                android:background="@drawable/buton_style_one"
+                android:padding="8dp" />
+        </LinearLayout>
+
+        <!-- Barra de búsqueda -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+
+            app:boxBackgroundColor="@color/white"
+            app:boxStrokeColor="@color/white"
+            app:boxCornerRadiusTopStart="16dp"
+            app:boxCornerRadiusTopEnd="16dp"
+            app:boxCornerRadiusBottomStart="16dp"
+            app:boxCornerRadiusBottomEnd="16dp"
+            app:startIconDrawable="@android:drawable/ic_menu_search"
+            app:startIconTint="@color/btn_one">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etBuscar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/search"
+                android:inputType="text"
+                android:textColor="@color/btn_one"
+                android:textColorHint="@color/btn_one" />
+        </com.google.android.material.textfield.TextInputLayout>
+    </LinearLayout>
+
+    <!-- tarjetas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TARJETA 1: Mis Solicitudes -->
+        <LinearLayout
+            android:id="@+id/btnMyRequest"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:background="@drawable/buton_style_two"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="8dp"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/requests"
+                android:textColor="@color/btn_one"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginEnd="50dp" />
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="85dp"
+                android:layout_gravity="end"
+                android:src="@drawable/ic_file" />
+        </LinearLayout>
+
+        <!-- TARJETA 2: Adopta un Perrito -->
+        <LinearLayout
+            android:id="@+id/btnAdoptPuppy"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:background="@drawable/buton_style_two"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="8dp"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/adopt_a_puppy"
+                android:textColor="@color/btn_one"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginEnd="50dp" />
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="95dp"
+                android:layout_gravity="end"
+                android:src="@drawable/ic_dogs" />
+        </LinearLayout>
+
+        <!-- TARJETA 3: Adopta un Gatito -->
+        <LinearLayout
+            android:id="@+id/btnAdoptKitty"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:background="@drawable/buton_style_two"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="8dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/adopt_a_kitty"
+                android:textColor="@color/btn_one"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginEnd="50dp" />
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="95dp"
+                android:layout_gravity="end"
+                android:src="@drawable/ic_cats" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
