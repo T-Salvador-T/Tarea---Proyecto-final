@@ -2,6 +2,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -12,8 +15,29 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Apppet"
         tools:targetApi="31">
+        <!-- AGREGAR ESTA LÍNEA -->
+        <activity android:name=".RequestDetailActivity" android:exported="false" />
+
         <activity
-            android:name=".RequestDetailsActivity"
+            android:name=".UserRequestsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RequestListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManageCatsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddCatActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddDogActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManageDogsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NewEmploye"
             android:exported="false" />
         <activity
             android:name=".AdoptRequestActivity"
@@ -31,11 +55,8 @@
             android:name=".KittyActivity"
             android:exported="false" />
         <activity
-            android:name=".MenuActivity"
-            android:exported="false" />
-        <activity
             android:name=".PrincipalActivity"
-            android:exported="false" /> <!-- LoginActivity como actividad principal -->
+            android:exported="false" />
         <activity
             android:name=".LoginActivity"
             android:exported="true">

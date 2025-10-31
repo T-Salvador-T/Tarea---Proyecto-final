@@ -27,10 +27,11 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/register_user"
+            android:text="Crear Cuenta"
             android:textAlignment="center"
             android:textSize="32sp"
             android:textStyle="bold"
+            android:textColor="@color/black"
             android:layout_marginBottom="20dp" />
 
         <!-- Campo Nombre -->
@@ -40,7 +41,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:boxStrokeColor="@color/design_default_color_primary"
+            app:boxStrokeColor="@color/btn_one"
             app:boxCornerRadiusTopStart="16dp"
             app:boxCornerRadiusTopEnd="16dp"
             app:boxCornerRadiusBottomStart="16dp"
@@ -50,7 +51,7 @@
                 android:id="@+id/etName"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="@string/name"
+                android:hint="Nombre completo"
                 android:inputType="textPersonName" />
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -61,7 +62,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:boxStrokeColor="@color/design_default_color_primary"
+            app:boxStrokeColor="@color/btn_one"
             app:boxCornerRadiusTopStart="16dp"
             app:boxCornerRadiusTopEnd="16dp"
             app:boxCornerRadiusBottomStart="16dp"
@@ -71,7 +72,7 @@
                 android:id="@+id/etEmail"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="@string/email"
+                android:hint="Email"
                 android:inputType="textEmailAddress" />
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -82,7 +83,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="15dp"
-            app:boxStrokeColor="@color/design_default_color_primary"
+            app:boxStrokeColor="@color/btn_one"
             app:boxCornerRadiusTopStart="16dp"
             app:boxCornerRadiusTopEnd="16dp"
             app:boxCornerRadiusBottomStart="16dp"
@@ -92,7 +93,7 @@
                 android:id="@+id/etPassword"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="@string/passwd"
+                android:hint="Contraseña"
                 android:inputType="textPassword" />
 
         </com.google.android.material.textfield.TextInputLayout>
@@ -103,8 +104,8 @@
             style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="15dp"
-            app:boxStrokeColor="@color/design_default_color_primary"
+            android:layout_marginBottom="25dp"
+            app:boxStrokeColor="@color/btn_one"
             app:boxCornerRadiusTopStart="16dp"
             app:boxCornerRadiusTopEnd="16dp"
             app:boxCornerRadiusBottomStart="16dp"
@@ -114,40 +115,10 @@
                 android:id="@+id/etConfirmPassword"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="@string/confrim_passwd"
+                android:hint="Confirmar Contraseña"
                 android:inputType="textPassword" />
 
         </com.google.android.material.textfield.TextInputLayout>
-
-        <!-- Texto y grupo de radios -->
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/rol_selection"
-            android:textStyle="bold"
-            android:layout_marginBottom="8dp"
-            android:textColor="@color/black"
-            android:textSize="16sp" />
-
-        <RadioGroup
-            android:id="@+id/radioGroupRole"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="14dp">
-
-            <RadioButton
-                android:id="@+id/radioUser"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="@string/normal_user"
-                android:checked="true" />
-
-            <RadioButton
-                android:id="@+id/radioEmployee"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="@string/employe" />
-        </RadioGroup>
 
         <!-- Botón Registrar -->
         <Button
@@ -157,7 +128,7 @@
             android:background="@drawable/buton_style_one"
             android:textSize="18sp"
             android:textColor="@android:color/white"
-            android:text="@string/register"
+            android:text="Crear Cuenta"
             app:backgroundTint="@null"
             android:layout_marginBottom="6dp" />
 
@@ -170,13 +141,13 @@
             android:layout_gravity="center"
             android:layout_marginTop="16dp" />
 
-        <!-- tv de login -->
+        <!-- Texto para login -->
         <TextView
-            android:id="@+id/tvRegister"
+            android:id="@+id/tvLogin"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/have_account"
-            android:textColor="@color/black"
+            android:text="¿Ya tienes cuenta? Inicia Sesión"
+            android:textColor="@color/btn_one"
             android:layout_marginTop="16dp"
             android:textStyle="normal" />
 

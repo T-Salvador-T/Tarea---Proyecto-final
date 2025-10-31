@@ -1,144 +1,198 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    tools:context=".RequestDetailsActivity"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
-    android:paddingBottom="24dp">
+    android:orientation="vertical"
+    android:background="@color/white">
 
+    <!-- Header -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:background="@color/btn_one"
+        android:padding="16dp">
 
-        <!-- Header -->
-        <LinearLayout
+        <ImageView
+            android:id="@+id/arrowBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            app:srcCompat="@drawable/ic_arrow_back_two"
+            android:padding="8dp" />
+
+        <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:gravity="center_vertical"
-            android:background="@color/btn_one"
-            android:padding="16dp">
+            android:textAlignment="center"
+            android:text="Detalles de Solicitud"
+            android:textColor="@color/white"
+            android:layout_marginBottom="10dp"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+    </LinearLayout>
 
-            <ImageView
-                android:id="@+id/arrowBack"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_gravity="start"
-                android:padding="8dp"
-                app:srcCompat="@drawable/ic_arrow_back_two" />
-
-            <TextView
-                android:id="@+id/tvAcceptedTitle"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:textAlignment="center"
-                android:text="@string/accepted"
-                android:textColor="@color/white"
-                android:layout_marginTop="8dp"
-                android:textSize="24sp"
-                android:textStyle="bold" />
-        </LinearLayout>
-
-        <!-- Contenedor -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center"
-            android:padding="16dp"
-            android:layout_marginTop="24dp"
-            android:layout_marginBottom="24dp">
-
-            <ImageView
-                android:id="@+id/imgAccepted"
-                android:layout_width="100dp"
-                android:layout_height="100dp"
-                android:src="@drawable/ic_accepted"
-                android:contentDescription="@string/accepted"
-                android:layout_gravity="center"
-                android:layout_marginBottom="8dp"
-                android:padding="8dp" />
-
-            <TextView
-                android:id="@+id/tvRequestName"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/accepted"
-                android:textSize="20sp"
-                android:textStyle="bold"
-                android:textColor="@color/btn_one"
-                android:gravity="center" />
-        </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="40dp">
+            android:orientation="vertical">
 
+            <!-- Información de la Mascota -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Adopción de perro: Billi"
+                android:text="Información de la Mascota"
                 android:textSize="18sp"
                 android:textStyle="bold"
                 android:textColor="@color/btn_one"
-                android:gravity="center"
-                android:layout_marginBottom="24dp" />
-
-            <!-- Fecha -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/date"
-                android:textSize="16sp"
-                android:textStyle="bold"
-                android:layout_marginBottom="4dp" />
-
-            <TextView
-                android:id="@+id/tvDate"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="29/10/2025"
-                android:textSize="16sp"
                 android:layout_marginBottom="16dp" />
 
-            <!-- Motivo de la adopción -->
             <TextView
-                android:layout_width="wrap_content"
+                android:id="@+id/tvPetName"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="@string/adopt_reason"
-                android:textSize="16sp"
+                android:text="Mascota: "
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvPetType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tipo: "
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Información del Solicitante -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Información del Solicitante"
+                android:textSize="18sp"
                 android:textStyle="bold"
-                android:layout_marginBottom="4dp" />
+                android:textColor="@color/btn_one"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:id="@+id/tvUserName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nombre: "
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvUserEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email: "
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvUserPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Teléfono: "
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvUserAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dirección: "
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Motivo de Adopción -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Motivo de Adopción"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/btn_one"
+                android:layout_marginBottom="8dp" />
 
             <TextView
                 android:id="@+id/tvReason"
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Deseo adoptar un compañero para mi familia."
-                android:textSize="16sp"
+                android:text="Motivo: "
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp"
+                android:padding="12dp"
+                android:background="@drawable/edittext_border" />
+
+            <!-- Información de Estado -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Información de Estado"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/btn_one"
                 android:layout_marginBottom="16dp" />
 
-            <!-- Solicitado por -->
             <TextView
-                android:layout_width="wrap_content"
+                android:id="@+id/tvStatus"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="@string/user_request"
-                android:textSize="16sp"
-                android:textStyle="bold"
-                android:layout_marginBottom="4dp" />
+                android:text="Estado: "
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp"
+                android:textStyle="bold" />
 
             <TextView
-                android:id="@+id/tvRequester"
-                android:layout_width="wrap_content"
+                android:id="@+id/tvDate"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Juan Pérez"
-                android:textSize="16sp"
-                android:layout_marginBottom="8dp" />
+                android:text="Fecha: "
+                android:textSize="14sp"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Botones de Acción -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="16dp">
+
+                <Button
+                    android:id="@+id/btnApprove"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="Aprobar"
+                    android:background="@drawable/buton_style_success"
+                    android:textColor="@color/white"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/btnReject"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:text="Rechazar"
+                    android:background="@drawable/buton_style_danger"
+                    android:textColor="@color/white"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
         </LinearLayout>
-    </LinearLayout>
-</ScrollView>
+    </ScrollView>
+
+</LinearLayout>

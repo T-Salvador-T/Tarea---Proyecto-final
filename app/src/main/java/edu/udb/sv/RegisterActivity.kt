@@ -1,12 +1,13 @@
 package edu.udb.sv
 
 import android.content.Intent
+import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.widget.Button
+import android.widget.ImageView
 import android.widget.ProgressBar
-import android.widget.RadioGroup
+import android.widget.TextView
 import android.widget.Toast
-import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.textfield.TextInputEditText
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.UserProfileChangeRequest
@@ -20,16 +21,15 @@ class RegisterActivity : AppCompatActivity() {
     private lateinit var etName: TextInputEditText
     private lateinit var etEmail: TextInputEditText
     private lateinit var etPassword: TextInputEditText
-    private lateinit var radioGroupRole: RadioGroup
+    private lateinit var etConfirmPassword: TextInputEditText
     private lateinit var btnRegister: Button
     private lateinit var progressBar: ProgressBar
+    private lateinit var arrowBack: ImageView
+    private lateinit var tvLogin: TextView
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_register)
-
-        // Inicializar Firebase Auth
-
 
         initViews()
         setupClickListeners()
@@ -39,14 +39,26 @@ class RegisterActivity : AppCompatActivity() {
         etName = findViewById(R.id.etName)
         etEmail = findViewById(R.id.etEmail)
         etPassword = findViewById(R.id.etPassword)
-        radioGroupRole = findViewById(R.id.radioGroupRole)
+        etConfirmPassword = findViewById(R.id.etConfirmPassword)
         btnRegister = findViewById(R.id.btnRegister)
         progressBar = findViewById(R.id.progressBar)
+        arrowBack = findViewById(R.id.arrowBack)
+        tvLogin = findViewById(R.id.tvLogin)
     }
 
     private fun setupClickListeners() {
         btnRegister.setOnClickListener {
             registerUser()
+        }
+
+        arrowBack.setOnClickListener {
+            finish()
+        }
+
+        tvLogin.setOnClickListener {
+            val intent = Intent(this, LoginActivity::class.java)
+            startActivity(intent)
+            finish()
         }
     }
 
@@ -54,13 +66,15 @@ class RegisterActivity : AppCompatActivity() {
         val name = etName.text.toString().trim()
         val email = etEmail.text.toString().trim()
         val password = etPassword.text.toString().trim()
-        val selectedRole = when (radioGroupRole.checkedRadioButtonId) {
-            R.id.radioEmployee -> "employee"
-            else -> "user"
+        val confirmPassword = etConfirmPassword.text.toString().trim()
+
+        if (name.isEmpty() || email.isEmpty() || password.isEmpty() || confirmPassword.isEmpty()) {
+            Toast.makeText(this, "Por favor, completa todos los campos", Toast.LENGTH_SHORT).show()
+            return
         }
 
-        if (name.isEmpty() || email.isEmpty() || password.isEmpty()) {
-            Toast.makeText(this, "Por favor, completa todos los campos", Toast.LENGTH_SHORT).show()
+        if (password != confirmPassword) {
+            Toast.makeText(this, "Las contraseñas no coinciden", Toast.LENGTH_SHORT).show()
             return
         }
 
@@ -76,7 +90,6 @@ class RegisterActivity : AppCompatActivity() {
                 if (task.isSuccessful) {
                     val user = auth.currentUser
                     if (user != null) {
-                        // Actualizar perfil con el nombre
                         val profileUpdates = UserProfileChangeRequest.Builder()
                             .setDisplayName(name)
                             .build()
@@ -84,20 +97,13 @@ class RegisterActivity : AppCompatActivity() {
                         user.updateProfile(profileUpdates)
                             .addOnCompleteListener { profileTask ->
                                 if (profileTask.isSuccessful) {
-                                    // Guardar información adicional en Realtime Database
-                                    saveUserToDatabase(user.uid, name, email, selectedRole)
+                                    // SIEMPRE crea como usuario normal
+                                    saveUserToDatabase(user.uid, name, email, "user")
                                 } else {
                                     showLoading(false)
-                                    Toast.makeText(
-                                        this,
-                                        "Error al actualizar perfil: ${profileTask.exception?.message}",
-                                        Toast.LENGTH_SHORT
-                                    ).show()
+                                    Toast.makeText(this, "Error al actualizar perfil", Toast.LENGTH_SHORT).show()
                                 }
                             }
-                    } else {
-                        showLoading(false)
-                        Toast.makeText(this, "Error: usuario no creado", Toast.LENGTH_SHORT).show()
                     }
                 } else {
                     showLoading(false)
@@ -110,7 +116,7 @@ class RegisterActivity : AppCompatActivity() {
         val user = hashMapOf(
             "name" to name,
             "email" to email,
-            "role" to role,
+            "role" to role, // Siempre "user" para registro público
             "createdAt" to System.currentTimeMillis()
         )
 
@@ -118,14 +124,14 @@ class RegisterActivity : AppCompatActivity() {
             .addOnCompleteListener { task ->
                 showLoading(false)
                 if (task.isSuccessful) {
-                    Toast.makeText(this, "Registro exitoso", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(this, "Cuenta creada exitosamente", Toast.LENGTH_SHORT).show()
 
                     // Redirigir al login
                     val intent = Intent(this, LoginActivity::class.java)
                     startActivity(intent)
                     finish()
                 } else {
-                    Toast.makeText(this, "Error al guardar datos del usuario: ${task.exception?.message}", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(this, "Error al guardar datos del usuario", Toast.LENGTH_SHORT).show()
                 }
             }
     }

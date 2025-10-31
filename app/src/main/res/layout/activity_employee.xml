@@ -2,14 +2,71 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:gravity="center"
-    android:orientation="vertical">
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white">
 
     <TextView
-        android:id="@+id/tvWelcome"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Bienvenido Empleado"
-        android:textSize="24sp" />
+        android:text="Panel de Empleado"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/btnAddUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Agregar Usuario"
+        android:backgroundTint="@color/light_blue"
+        android:textColor="@color/white"
+        android:layout_marginBottom="16dp"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnDogs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Listado de Perros"
+        android:backgroundTint="@color/btn_one"
+        android:textColor="@color/white"
+        android:layout_marginBottom="16dp"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnCats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Listado de Gatos"
+        android:backgroundTint="@color/btn_one"
+        android:textColor="@color/white"
+        android:layout_marginBottom="32dp"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnRequests"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Solicitudes de Adopción"
+        android:layout_margin="8dp"
+        android:background="@drawable/buton_style_one" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/gray"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cerrar Sesión"
+        android:backgroundTint="@color/gray"
+        android:textColor="@color/white"
+        android:textSize="16sp" />
 
 </LinearLayout>
