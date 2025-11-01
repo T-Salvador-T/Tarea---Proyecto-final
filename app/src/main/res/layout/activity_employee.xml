@@ -1,72 +1,153 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp"
-    android:background="@color/white">
+    android:padding="24dp"
+    android:background="@color/white"
+    android:gravity="center">
 
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Panel de Empleado"
-        android:textSize="24sp"
+        android:textSize="28sp"
         android:textStyle="bold"
         android:textColor="@color/black"
         android:gravity="center"
-        android:layout_marginBottom="32dp" />
+        android:layout_marginBottom="40dp" />
 
-    <Button
-        android:id="@+id/btnAddUser"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Agregar Usuario"
-        android:backgroundTint="@color/light_blue"
-        android:textColor="@color/white"
-        android:layout_marginBottom="16dp"
-        android:textSize="16sp" />
+    <!-- Botón Agregar Usuario -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="280dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp"
+        app:strokeColor="@color/teal_700"
+        app:strokeWidth="2dp">
 
-    <Button
-        android:id="@+id/btnDogs"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Listado de Perros"
-        android:backgroundTint="@color/btn_one"
-        android:textColor="@color/white"
-        android:layout_marginBottom="16dp"
-        android:textSize="16sp" />
+        <Button
+            android:id="@+id/btnAddUser"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text=" Agregar Usuario"
+            android:background="@drawable/button_gradient_teal"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="8dp"
+            app:backgroundTint="@null" />
 
-    <Button
-        android:id="@+id/btnCats"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Listado de Gatos"
-        android:backgroundTint="@color/btn_one"
-        android:textColor="@color/white"
-        android:layout_marginBottom="32dp"
-        android:textSize="16sp" />
+    </com.google.android.material.card.MaterialCardView>
 
-    <Button
-        android:id="@+id/btnRequests"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Solicitudes de Adopción"
-        android:layout_margin="8dp"
-        android:background="@drawable/buton_style_one" />
+    <!-- Botón Listado de Perros -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="280dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp"
+        app:strokeColor="@color/orange_dark"
+        app:strokeWidth="2dp">
 
+        <Button
+            android:id="@+id/btnDogs"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text=" Listado de Perros"
+            android:background="@drawable/button_gradient_orange"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="8dp"
+            app:backgroundTint="@null" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Botón Listado de Gatos -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="280dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp"
+        app:strokeColor="@color/purple_700"
+        app:strokeWidth="2dp">
+
+        <Button
+            android:id="@+id/btnCats"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text=" Listado de Gatos"
+            android:background="@drawable/button_gradient_purple"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="8dp"
+            app:backgroundTint="@null" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Botón Solicitudes -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="280dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="30dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp"
+        app:strokeColor="@color/indigo_700"
+        app:strokeWidth="2dp">
+
+        <Button
+            android:id="@+id/btnRequests"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text=" Solicitudes de Adopción"
+            android:background="@drawable/button_gradient_indigo"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="8dp"
+            app:backgroundTint="@null" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Separador -->
     <View
-        android:layout_width="match_parent"
-        android:layout_height="1dp"
-        android:background="@color/gray"
-        android:layout_marginBottom="16dp" />
+        android:layout_width="200dp"
+        android:layout_height="2dp"
+        android:background="@drawable/gradient_divider"
+        android:layout_gravity="center"
+        android:layout_marginBottom="25dp" />
 
-    <Button
-        android:id="@+id/btnLogout"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Cerrar Sesión"
-        android:backgroundTint="@color/gray"
-        android:textColor="@color/white"
-        android:textSize="16sp" />
+    <!-- Botón Cerrar Sesión -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="200dp"
+        android:layout_height="70dp"
+        android:layout_gravity="center"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="3dp"
+        app:strokeColor="@color/red_700"
+        app:strokeWidth="1dp">
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text=" Cerrar Sesión"
+            android:background="@drawable/button_gradient_red"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:padding="8dp"
+            app:backgroundTint="@null" />
+
+    </com.google.android.material.card.MaterialCardView>
 
 </LinearLayout>

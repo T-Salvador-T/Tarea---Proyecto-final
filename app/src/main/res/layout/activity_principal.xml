@@ -8,23 +8,39 @@
     android:gravity="center_horizontal"
     android:background="@color/white">
 
+    <!-- Texto Welcome en naranja -->
+    <TextView
+        android:id="@+id/tvWeolcomeOne"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:layout_marginBottom="40dp"
+        android:textAlignment="center"
+        android:textSize="36sp"
+        android:textColor="@color/orange"
+        android:textStyle="bold"
+        android:text="@string/welcome" />
+
     <!--logo-->
     <ImageView
         android:id="@+id/imgLogo"
         android:layout_width="390dp"
         android:layout_height="210dp"
-        android:layout_marginTop="165dp"
         android:layout_marginBottom="100dp"
         app:srcCompat="@drawable/ic_launcher" />
 
+    <!-- Botón Iniciar Sesión -->
     <LinearLayout
+        android:id="@+id/btnLogin"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:gravity="center"
         android:background="@drawable/buton_style_one"
         android:padding="12dp"
-        android:layout_marginBottom="30dp">
+        android:layout_marginBottom="30dp"
+        android:clickable="true"
+        android:focusable="true">
 
         <ImageView
             android:layout_width="24dp"
@@ -41,14 +57,18 @@
             android:textStyle="bold" />
     </LinearLayout>
 
+    <!-- Botón Registrarse -->
     <LinearLayout
+        android:id="@+id/btnRegister"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:gravity="center"
         android:background="@drawable/buton_style_two"
         android:padding="12dp"
-        android:layout_marginBottom="30dp">
+        android:layout_marginBottom="30dp"
+        android:clickable="true"
+        android:focusable="true">
 
         <ImageView
             android:layout_width="24dp"
@@ -64,8 +84,5 @@
             android:textColor="@color/btn_one"
             android:textStyle="bold" />
     </LinearLayout>
-
-
-
 
 </LinearLayout>

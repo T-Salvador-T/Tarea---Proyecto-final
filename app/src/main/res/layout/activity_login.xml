@@ -26,6 +26,7 @@
         android:layout_marginBottom="15dp"
         android:textAlignment="center"
         android:textSize="50sp"
+        android:textColor="@color/orange"
         android:text="@string/welcome" />
 
     <TextView
@@ -37,7 +38,7 @@
         android:textAlignment="center"
         android:text="@string/welcome_two" />
 
-<!--logo-->
+    <!--logo-->
     <ImageView
         android:id="@+id/imgLogo"
         android:layout_width="390dp"
@@ -52,31 +53,47 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="12dp"
-        app:boxStrokeColor="@color/design_default_color_primary">
+        app:boxStrokeColor="@color/orange"
+        app:hintTextColor="@color/orange"
+        app:boxStrokeWidth="2dp"
+        app:boxStrokeWidthFocused="2dp"
+        app:boxCornerRadiusTopStart="16dp"
+        app:boxCornerRadiusTopEnd="16dp"
+        app:boxCornerRadiusBottomStart="16dp"
+        app:boxCornerRadiusBottomEnd="16dp">
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/etEmail"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@drawable/rounded_border"
+            android:textColor="@color/black"
+            android:textColorHint="@color/orange"
             android:hint="@string/email"
             android:inputType="textEmailAddress" />
     </com.google.android.material.textfield.TextInputLayout>
 
-<!-- campo passwd -->
+    <!-- campo passwd -->
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/tilPassword"
         style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="15dp"
-        app:boxStrokeColor="@color/design_default_color_primary">
+        app:boxStrokeColor="@color/orange"
+        app:hintTextColor="@color/orange"
+        app:boxStrokeWidth="2dp"
+        app:boxStrokeWidthFocused="2dp"
+        app:boxCornerRadiusTopStart="16dp"
+        app:boxCornerRadiusTopEnd="16dp"
+        app:boxCornerRadiusBottomStart="16dp"
+        app:boxCornerRadiusBottomEnd="16dp">
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/etPassword"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@drawable/rounded_border"
+            android:textColor="@color/black"
+            android:textColorHint="@color/orange"
             android:hint="@string/passwd"
             android:inputType="textPassword" />
     </com.google.android.material.textfield.TextInputLayout>
@@ -90,7 +107,8 @@
         android:text="@string/sign_up"
         app:backgroundTint="@null"
         android:layout_marginBottom="16dp" />
-<!--barra progreso-->
+
+    <!--barra progreso-->
     <ProgressBar
         android:id="@+id/progressBar"
         android:layout_width="wrap_content"

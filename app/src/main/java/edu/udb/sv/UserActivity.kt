@@ -16,7 +16,6 @@ class UserActivity : AppCompatActivity() {
     private val database: FirebaseDatabase = FirebaseDatabase.getInstance()
 
     private lateinit var tvUserName: TextView
-    private lateinit var etBuscar: TextInputEditText
     private lateinit var btnMyRequest: android.widget.LinearLayout
     private lateinit var btnAdoptPuppy: android.widget.LinearLayout
     private lateinit var btnAdoptKitty: android.widget.LinearLayout
@@ -33,28 +32,26 @@ class UserActivity : AppCompatActivity() {
 
     private fun initViews() {
         tvUserName = findViewById(R.id.tvUserName)
-        etBuscar = findViewById(R.id.etBuscar)
         btnMyRequest = findViewById(R.id.btnMyRequest)
         btnAdoptPuppy = findViewById(R.id.btnAdoptPuppy)
         btnAdoptKitty = findViewById(R.id.btnAdoptKitty)
         btnLogout = findViewById(R.id.btnLogout)
+
+        // ← QUITADO: etBuscar ya no existe en el layout
     }
 
     private fun setupClickListeners() {
         btnMyRequest.setOnClickListener {
-            // ← CORREGIDO: Ir a MIS SOLICITUDES (no al formulario)
             val intent = Intent(this, UserRequestsActivity::class.java)
             startActivity(intent)
         }
 
         btnAdoptPuppy.setOnClickListener {
-            // Ir a Lista de Perros para Adopción
             val intent = Intent(this, PuppyActivity::class.java)
             startActivity(intent)
         }
 
         btnAdoptKitty.setOnClickListener {
-            // Ir a Lista de Gatos para Adopción
             val intent = Intent(this, KittyActivity::class.java)
             startActivity(intent)
         }
@@ -63,15 +60,7 @@ class UserActivity : AppCompatActivity() {
             logout()
         }
 
-        // Buscar (funcionalidad básica)
-        etBuscar.setOnEditorActionListener { _, actionId, _ ->
-            if (actionId == android.view.inputmethod.EditorInfo.IME_ACTION_SEARCH) {
-                performSearch()
-                true
-            } else {
-                false
-            }
-        }
+        // ← QUITADO: El listener de búsqueda ya no es necesario
     }
 
     private fun loadUserData() {
@@ -96,14 +85,6 @@ class UserActivity : AppCompatActivity() {
                     // Manejar error
                 }
             })
-        }
-    }
-
-    private fun performSearch() {
-        val searchText = etBuscar.text.toString().trim()
-        if (searchText.isNotEmpty()) {
-            Toast.makeText(this, "Buscando: $searchText", Toast.LENGTH_SHORT).show()
-            // Aquí puedes implementar la búsqueda en Firebase
         }
     }
 

@@ -5,10 +5,34 @@
     <color name="gray">#B0B0B0</color>
     <color name="btn_one">#de8755</color>
     <color name="light_blue">#5a98e8</color>
+    <color name="darker_gray">#212121</color>
 
     <color name="ic_dogs_background">#FFFFFF</color>
 
     <color name="green">#4CAF50</color>
     <color name="red">#F44336</color>
     <color name="orange">#FF9800</color>
+    <color name="dark_gray">#757575</color>
+
+    <!-- Colores nuevos -->
+    <color name="teal_500">#009688</color>
+    <color name="teal_700">#00796B</color>
+
+    <color name="orange_500">#FF9800</color>
+    <color name="orange_700">#F57C00</color>
+    <color name="orange_dark">#E65100</color>
+
+    <color name="purple_500">#9C27B0</color>
+    <color name="purple_700">#7B1FA2</color>
+
+    <color name="indigo_500">#3F51B5</color>
+    <color name="indigo_700">#303F9F</color>
+
+    <color name="red_500">#F44336</color>
+    <color name="red_700">#D32F2F</color>
+
+    <color name="gray_light">#E0E0E0</color>
+
+
+
 </resources>

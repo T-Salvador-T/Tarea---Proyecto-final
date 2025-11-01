@@ -2,7 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    tools:context=".AddUserActivity"
+    tools:context=".NewEmploye"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/white"
@@ -41,7 +41,9 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:boxStrokeColor="@color/btn_one"
+            app:boxStrokeColor="@color/orange"
+            app:hintTextColor="@color/orange"
+            app:boxStrokeWidth="2dp"
             app:boxCornerRadiusTopStart="16dp"
             app:boxCornerRadiusTopEnd="16dp"
             app:boxCornerRadiusBottomStart="16dp"
@@ -51,6 +53,8 @@
                 android:id="@+id/etName"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textColorHint="@color/orange"
                 android:hint="Nombre completo"
                 android:inputType="textPersonName" />
         </com.google.android.material.textfield.TextInputLayout>
@@ -62,7 +66,9 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:boxStrokeColor="@color/btn_one"
+            app:boxStrokeColor="@color/orange"
+            app:hintTextColor="@color/orange"
+            app:boxStrokeWidth="2dp"
             app:boxCornerRadiusTopStart="16dp"
             app:boxCornerRadiusTopEnd="16dp"
             app:boxCornerRadiusBottomStart="16dp"
@@ -72,6 +78,8 @@
                 android:id="@+id/etEmail"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textColorHint="@color/orange"
                 android:hint="Email"
                 android:inputType="textEmailAddress" />
         </com.google.android.material.textfield.TextInputLayout>
@@ -83,7 +91,9 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="15dp"
-            app:boxStrokeColor="@color/btn_one"
+            app:boxStrokeColor="@color/orange"
+            app:hintTextColor="@color/orange"
+            app:boxStrokeWidth="2dp"
             app:boxCornerRadiusTopStart="16dp"
             app:boxCornerRadiusTopEnd="16dp"
             app:boxCornerRadiusBottomStart="16dp"
@@ -93,6 +103,8 @@
                 android:id="@+id/etPassword"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textColorHint="@color/orange"
                 android:hint="Contraseña"
                 android:inputType="textPassword" />
 
@@ -119,13 +131,17 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="Usuario Normal"
+                android:textColor="@color/black"
+                android:buttonTint="@color/orange"
                 android:checked="true" />
 
             <RadioButton
                 android:id="@+id/radioEmployee"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Empleado" />
+                android:text="Empleado"
+                android:textColor="@color/black"
+                android:buttonTint="@color/orange" />
         </RadioGroup>
 
         <!-- Botón Agregar Usuario -->

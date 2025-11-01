@@ -15,9 +15,18 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Apppet"
         tools:targetApi="31">
-        <!-- AGREGAR ESTA LÍNEA -->
-        <activity android:name=".RequestDetailActivity" android:exported="false" />
 
+        <!-- PrincipalActivity como actividad principal -->
+        <activity
+            android:name=".PrincipalActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".RequestDetailActivity" android:exported="false" />
         <activity
             android:name=".UserRequestsActivity"
             android:exported="false" />
@@ -54,18 +63,10 @@
         <activity
             android:name=".KittyActivity"
             android:exported="false" />
-        <activity
-            android:name=".PrincipalActivity"
-            android:exported="false" />
+        <!-- LoginActivity ya no es la principal -->
         <activity
             android:name=".LoginActivity"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity>
+            android:exported="false" />
         <activity
             android:name=".RegisterActivity"
             android:exported="false" />

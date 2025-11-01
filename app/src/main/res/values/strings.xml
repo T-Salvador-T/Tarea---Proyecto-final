@@ -23,8 +23,8 @@
     <string name="adopt_a_puppy_two">Caninos en adopción</string>
     <string name="my_request">Mis solicitudes</string>
     <string name="request">Solicitud de adopción</string>
-    <string name="adopt_me">Adóptame 🐾</string>
-    <string name="complet_data">Completa tus datos para enviar la solicitud de adopción 🐾</string>
+    <string name="adopt_me">Adóptame </string>
+    <string name="complet_data">Completa tus datos para enviar la solicitud de adopción </string>
     <string name="phone">Teléfono de contacto</string>
     <string name="address">Dirección completa</string>
     <string name="reason">¿Por qué deseas adoptar?</string>
